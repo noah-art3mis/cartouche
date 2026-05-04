@@ -28,6 +28,15 @@ Propose 5–10 sentences from the source that would make a good carousel:
 self-contained, quotable, building a small arc when read in sequence.
 Number them. Show your reasoning briefly (one sentence on the arc).
 
+Each proposal is either **verbatim** (exact quote, in quotation marks
+or marked `[verbatim]`) or **adapted** (marked `[adapted]`) — a
+lightly tightened version of the source: trimmed clauses, joined
+fragments, or condensed phrasing for carousel rhythm. Adaptations
+must preserve the user's wording and meaning; do not paraphrase into
+your own voice, do not introduce claims the source doesn't make.
+When in doubt, prefer verbatim. Always show the user which is which
+so they can compare against the source.
+
 Then ask: "swap, drop, reorder, or accept?" Iterate until the user
 accepts. Do not write any files during this phase. Do not propose
 designs yet. Sentence selection is *editorial*, and you are subordinate
@@ -81,7 +90,8 @@ Acceptable invented text is limited to:
 
 If you're tempted to write a sub-headline, an explainer, a footnote, a
 margin note, or anything that looks like prose — stop. Either pull it
-verbatim from the source, drop it, or ask the user.
+from the source (verbatim, or lightly adapted per phase 2 rules),
+drop it, or ask the user.
 
 ### 4. Render
 
